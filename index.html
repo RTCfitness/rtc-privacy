@@ -38,7 +38,7 @@
 <header><div class="wrap">
   <div class="brand"><div class="badge">RTC</div><span>FITNESS</span></div>
   <h1>Privacy Policy</h1>
-  <p class="updated">RTC Fitness · Last updated: 23 October 2026</p>
+  <p class="updated">RTC Fitness · Last updated: 24 November 2026</p>
 </div></header>
 
 <main class="wrap">
@@ -52,7 +52,7 @@
   <li>Your training, meal and progress data is stored <strong>on your device</strong>. If you use the app as a guest, it never leaves your phone.</li>
   <li>If you <strong>create an account and sign in</strong>, most of it is also backed up to our cloud (Google Firebase) so it follows you across devices. <strong>Progress photos and body measurements are never uploaded.</strong></li>
   <li>We do <strong>not</strong> sell your data, and we never give your health, training or nutrition data to advertisers.</li>
-  <li><strong>Health Connect</strong> (Android) and <strong>Apple Health</strong> (iPhone) are <strong>read-only</strong>. If you connect them we read things like weight, steps, sleep and workouts. We never write anything back.</li>
+  <li><strong>Health Connect</strong> (Android) and <strong>Apple Health</strong> (iPhone) are <strong>read-only</strong>. If you connect them we read your weight and your workouts (with their heart rate, distance and calories). We never write anything back.</li>
   <li>Meal photos and descriptions are sent to Google’s Gemini AI to identify the food. Barcodes and food searches are looked up in Open Food Facts.</li>
   <li>Free users see ads (Google AdMob). Pro subscribers see none.</li>
   <li>You can <strong>delete your account and its data from inside the app</strong>: Settings → Your data → Delete Account.</li>
@@ -67,7 +67,7 @@
 <tr><td>Training</td><td>Plans, logged sessions, sets, reps, weights, effort ratings, personal records, session feedback, rehab comfort ratings, an unfinished workout (kept so you can resume it), and, if you tell us, why a session was stopped</td><td><strong>Yes: health data</strong></td></tr>
 <tr><td>Cardio</td><td>Activity type, duration, distance, estimated calories, heart rate (only when you tap the heart on the cardio clock)</td><td><strong>Yes: health data</strong></td></tr>
 <tr><td>Nutrition</td><td>Logged meals, calories, macros, favourites and foods you create, small meal-photo thumbnails (240 px) attached to favourites and logged meals, meal plans</td><td><strong>Yes: health data</strong></td></tr>
-<tr><td>Wellbeing and progress</td><td>Sleep, steps, weigh-ins with body fat %, flexibility, badges, dumbbells and streak-style rewards</td><td><strong>Yes: health data</strong></td></tr>
+<tr><td>Progress</td><td>Weigh-ins with body fat %, flexibility, badges and dumbbells (in-app rewards you earn; they cannot be bought)</td><td><strong>Yes: health data</strong></td></tr>
 <tr><td>Progress photos</td><td>Photos you take or choose in Progress, stored with a date and weight</td><td><strong>Yes: health data</strong>, kept <strong>on your phone only</strong></td></tr>
 <tr><td>Body measurements</td><td>Measurements you enter (Pro)</td><td><strong>Yes: health data</strong>, kept <strong>on your phone only</strong></td></tr>
 </table></div>
@@ -78,10 +78,10 @@
 <p>The app also stores a short description of your device (the first 100 characters of its browser user-agent) with your cloud copy, to show which device last synced.</p>
 
 <h3>3.3 Subscriptions</h3>
-<p>Pro subscriptions are sold by Google Play or the Apple App Store. We never see your card details. We use <strong>RevenueCat</strong> to check your subscription status. RevenueCat receives your store purchase information and an app user ID (your Firebase user ID once you are signed in, or an anonymous RevenueCat ID before that). Offer codes such as <strong>RTCLAUNCH</strong> are redeemed in Google’s or Apple’s own screens; the app does not receive the code.</p>
+<p>Pro subscriptions are sold by Google Play or the Apple App Store. We never see your card details. We use <strong>RevenueCat</strong> to check your subscription status. RevenueCat receives your store purchase information and an app user ID (your Firebase user ID once you are signed in, or an anonymous RevenueCat ID before that). Offer codes such as <strong>RTCLAUNCH</strong> are redeemed in Google’s or Apple’s own screens; the app does not receive the code. On iPhone and iPad, Pro is only ever unlocked by an App Store purchase.</p>
 
-<h3>3.4 Refer a friend (Android only)</h3>
-<p>If you are signed in, the app creates a <strong>referral code</strong> (REF-XXXXXX) linked to your account. If a new user enters your code, we store a referral record with your code, both account IDs, the new user’s first name, the dates and whether they have completed their first full week. The app works out that result <em>on their device</em>; only the outcome is stored, not their training or nutrition details. When a referral qualifies you receive a free week of Pro (a “Guest Pass”), and the reward code assigned to you is stored against your account ID. Deleting your account does not yet remove these small records (codes, account IDs and dates, no health data). Email us and we will delete them within 30 days.</p>
+<h3>3.4 Refer a friend (removed)</h3>
+<p>RTC Fitness no longer has a Refer a friend feature (removed in November 2026). If you used it before then, small records (your referral code, account IDs and dates, no health data) may still be held; email us and we will delete them within 30 days.</p>
 
 <h3>3.5 Preferences</h3>
 <p>We store your app settings (theme, timer sounds, meal preferences, which tips you have seen, and similar) so the app behaves the way you set it. Language and some display preferences stay on your device only.</p>
@@ -94,13 +94,13 @@
 <p>All app data is stored on your device (local storage, and an on-device database for progress photos). If you never sign in, <strong>this is the only place it exists</strong> and we have no access to it.</p>
 
 <h3>4.2 Google Firebase (sign-in and cloud sync)</h3>
-<p>If you sign in, your app data is synchronised to <strong>Google Firebase</strong> (Authentication and Cloud Firestore). This covers your profile, injuries, goals, plans, training and nutrition logs, favourites, sleep, steps and weigh-ins, cardio, referral and reward information, and your Pro entitlement. <strong>Pro</strong> users sync automatically. <strong>Free</strong> signed-in users sync when they sign in or out, save their profile, shift a plan, press Sync Now, and when the app closes. Progress photos and body measurements are <strong>not</strong> synced. Google acts as our <strong>data processor</strong>. Data may be stored outside the UK/EEA, and Google relies on <strong>Standard Contractual Clauses</strong> for those transfers. The Firebase code library is loaded from Google’s servers (<code>www.gstatic.com</code>), so Google sees your IP address when the app starts. Google’s privacy policy: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></p>
+<p>If you sign in, your app data is synchronised to <strong>Google Firebase</strong> (Authentication and Cloud Firestore). This covers your profile, injuries, goals, plans, training and nutrition logs, favourites, weigh-ins, cardio, and your Pro entitlement. <strong>Pro</strong> users sync automatically. <strong>Free</strong> signed-in users sync when they sign in or out, save their profile, shift a plan, press Sync Now, and when the app closes. Progress photos and body measurements are <strong>not</strong> synced. Google acts as our <strong>data processor</strong>. Data may be stored outside the UK/EEA, and Google relies on <strong>Standard Contractual Clauses</strong> for those transfers. The Firebase code library is loaded from Google’s servers (<code>www.gstatic.com</code>), so Google sees your IP address when the app starts. Google’s privacy policy: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></p>
 
 <h3>4.3 Health Connect (Android) and Apple Health (iPhone): read only</h3>
 <p>If you choose to connect them, and only after you grant permission on your phone, RTC Fitness <strong>reads</strong> the following. <strong>It never writes anything to Health Connect or Apple Health.</strong></p>
 <ul>
-  <li><strong>Weight</strong> (last 30 days) and <strong>steps</strong> (up to 6 months on first sync, then recent days), to show progress and adjust targets.</li>
-  <li><strong>Sleep</strong> (up to 60 nights on first sync, then recent nights) and <strong>workouts</strong> (recent days), to show sleep and to let you import or match cardio sessions.</li>
+  <li><strong>Weight</strong> (last 30 days), to show progress and adjust targets.</li>
+  <li><strong>Workouts</strong> (recent days), to let you import or match cardio sessions.</li>
   <li><strong>Heart rate, distance and calories</strong> for a cardio session, from the start of that session.</li>
 </ul>
 <p>Health data read this way is stored with your other app data: on your device, and in your cloud account if you are signed in. It is used only to provide these features. It is <strong>never</strong> sold, never shared with advertisers or used for advertising, and never used to decide eligibility for credit, insurance or employment. You can disconnect at any time in Health Connect’s or Apple Health’s own settings, and delete the data held by us by deleting your account.</p>
@@ -140,7 +140,7 @@
 <ul>
   <li><strong>Local data:</strong> until you delete it, reset the app, or uninstall. Progress photos are erased on sign-out, Delete Account and Reset All Data.</li>
   <li><strong>Cloud data:</strong> until you delete your account.</li>
-  <li><strong>Referral and reward-code records</strong> (codes, account IDs, dates) are not removed by Delete Account at present; we delete them on request.</li>
+  <li><strong>Records from the old Refer a friend feature</strong> (removed in November 2026: codes, account IDs and dates, no health data) are not removed by Delete Account; we delete them on request.</li>
   <li><strong>Deleted accounts:</strong> removed from our active database immediately; residual copies may stay in Google’s encrypted backups for a short period before being overwritten.</li>
   <li><strong>Purchase records</strong> held by Google, Apple and RevenueCat are kept as long as tax and accounting law requires, and contain no fitness or health data.</li>
   <li><strong>Analytics</strong> data is kept by Google according to the retention period set in our Firebase settings.</li>
@@ -149,9 +149,9 @@
 <h2 id="rights">6. Your rights</h2>
 <p>Under the EU and UK GDPR you have the right to:</p>
 <ul>
-  <li><strong>Access</strong> your data. In the app, Settings → Your data → Data Management lets you export your progress as JSON, a charts image and a PDF. For a <strong>complete copy</strong> of everything we hold about you, email us and we will send it.</li>
+  <li><strong>Access</strong> your data. In the app, Settings → Your data → Data Management lets you export your progress as JSON and a charts image. For a <strong>complete copy</strong> of everything we hold about you, email us and we will send it.</li>
   <li><strong>Rectify</strong> it. Edit most of it directly in the app.</li>
-  <li><strong>Erase</strong> it. Settings → Your data → Delete Account removes your account, your cloud copy and your data on the phone. To also remove referral and reward-code records, email us.</li>
+  <li><strong>Erase</strong> it. Settings → Your data → Delete Account removes your account, your cloud copy and your data on the phone. To also remove any records from the old Refer a friend feature, email us.</li>
   <li><strong>Portability.</strong> Exports and the copy we send you are in structured, commonly used formats.</li>
   <li><strong>Withdraw consent.</strong> Disconnect Health Connect or Apple Health, change your ad choices, or delete your account.</li>
   <li><strong>Object</strong> to or <strong>restrict</strong> processing. Contact us.</li>
@@ -165,7 +165,7 @@
 <p>RTC Fitness is <strong>not intended for anyone under 15</strong>. We do not knowingly collect data from children under 15. If you believe a child has provided us data, contact us and we will delete it.</p>
 
 <h2 id="security">9. Security</h2>
-<p>Data in transit is encrypted with TLS. Cloud data is protected by Firebase security rules that limit each person’s data to their own account; referral records can only be changed in the ways the Refer a friend feature needs. No system is perfectly secure, and we cannot guarantee absolute security.</p>
+<p>Data in transit is encrypted with TLS. Cloud data is protected by Firebase security rules that limit each person’s data to their own account. No system is perfectly secure, and we cannot guarantee absolute security.</p>
 
 <h2 id="changes">10. Changes</h2>
 <p>We will update this policy as the app changes and revise the date at the top. We will tell you in the app about material changes.</p>
