@@ -38,7 +38,7 @@
 <header><div class="wrap">
   <div class="brand"><div class="badge">RTC</div><span>FITNESS</span></div>
   <h1>Privacy Policy</h1>
-  <p class="updated">RTC Fitness · Last updated: 13 December 2026</p>
+  <p class="updated">RTC Fitness · Last updated: 27 December 2026</p>
 </div></header>
 
 <main class="wrap">
@@ -57,6 +57,7 @@
   <li><strong>Voice search</strong> uses your phone’s own speech recognition to turn your words into search text. We never record, store or receive your audio.</li>
   <li>Free users see ads (Google AdMob). Pro subscribers see none.</li>
   <li>We use <strong>Meta’s app SDK</strong> to measure which of our own ads on Facebook and Instagram brought people to the app (installs, app opens and finished set-up). In the UK and EU it only runs if you agree to Meta in the consent form. No health, training or nutrition data is ever sent to Meta.</li>
+  <li><strong>Squads are optional.</strong> If you join one, its members see your username and some of your training (for example the days you trained and your personal records). They never see your body weight, body fat, calories, what you ate or the weight on each lift.</li>
   <li>You can <strong>delete your account and its data from inside the app</strong>: Settings → Your data → Delete Account.</li>
 </ul></div>
 
@@ -85,11 +86,22 @@
 <h3>3.4 Refer a friend (removed)</h3>
 <p>RTC Fitness no longer has a Refer a friend feature (removed in November 2026). If you used it before then, small records (your referral code, account IDs and dates, no health data) may still be held; email us and we will delete them within 30 days.</p>
 
-<h3>3.5 Preferences</h3>
+<h3>3.5 Squads (optional)</h3>
+<p>A Squad is a group of 2 to 12 people who train towards the same Missions. You only take part if you create or join one, and you need an account. If you do, we also store:</p>
+<ul>
+  <li><strong>Your Squad profile:</strong> the username you choose, your companion, your time zone, who may invite you, people you block, and which Squad you are in.</li>
+  <li><strong>Your week:</strong> the numbers your Squad can see or that its Missions add up (listed in 4.14).</li>
+  <li><strong>What you do in the Squad:</strong> votes, kudos, invites and requests to join, a training plan you choose to offer, and live partner workouts.</li>
+  <li><strong>Reports:</strong> if you report a person or a Squad, the reason you pick and the account IDs involved.</li>
+  <li><strong>A notification token</strong>, only if notifications are allowed on your phone (see 4.10).</li>
+</ul>
+<p>Some of this is health data. Our lawful basis is your explicit consent, given by creating or joining a Squad. You can withdraw it at any time by leaving the Squad.</p>
+
+<h3>3.6 Preferences</h3>
 <p>We store your app settings (theme, timer sounds, meal preferences, which tips you have seen, and similar) so the app behaves the way you set it. Language and some display preferences stay on your device only.</p>
 
-<h3>3.6 Data we do not collect</h3>
-<p>We do not collect your precise location, contacts, call logs, SMS or browsing history. The app asks for <strong>microphone and speech recognition</strong> access only when you tap the microphone in a search bar (see 4.12). It asks for <strong>camera</strong> access only when you use Snap, Scan barcode, Make a meal or progress photos, and for <strong>photo library</strong> access only when you choose to pick a photo or save a share card. The app has no crash-reporting service, and sends <strong>no push notifications</strong> (see 4.10).</p>
+<h3>3.7 Data we do not collect</h3>
+<p>We do not collect your precise location, contacts, call logs, SMS or browsing history. The app asks for <strong>microphone and speech recognition</strong> access only when you tap the microphone in a search bar (see 4.12). It asks for <strong>camera</strong> access only when you use Snap, Scan barcode, Make a meal or progress photos, and for <strong>photo library</strong> access only when you choose to pick a photo or save a share card. The app has no crash-reporting service. It sends push notifications only for Squads, and only if you allow them (see 4.10).</p>
 
 <h2 id="where">4. Where your data goes</h2>
 <h3>4.1 On your device</h3>
@@ -134,7 +146,9 @@
 <p>If you choose <strong>Report a problem</strong> or <strong>Send feedback</strong>, the app opens your own email app with a summary: device and app version, screen size, language, time zone, your Firebase user ID, Pro and billing status, ad-consent status, the size of your saved data, and a log of up to 500 recent lines of what the app did. Keys, tokens and email addresses are removed from the log, but a name you typed could still appear. <strong>Nothing is sent unless you press send</strong> in your email app, and you can edit it first.</p>
 
 <h3>4.10 Notifications</h3>
-<p>Reminders (training day, weigh-in, confirm day, rest finished and similar) are <strong>local notifications</strong> scheduled on your phone. We do not use push notifications, and no data is sent to a server to show them. You can switch them off in the app or in your phone’s settings.</p>
+<p><strong>Reminders</strong> (training day, weigh-in, confirm day, rest finished and similar) are <strong>local notifications</strong> scheduled on your phone. No data is sent to a server to show them.</p>
+<p><strong>Squad notifications</strong> (a request to join, an invite, kudos, a vote, a completed Mission, an invitation to train together) are push notifications. They are used only if you are in a Squad, or have asked to join one, and notifications are allowed on your phone. We then store a notification token for your phone, its type (Android or iPhone) and your app language, and send the message through Google’s Firebase Cloud Messaging and, on iPhone, Apple’s push service. A message can contain a username and a Squad name, never your weight, meals or workout details. Turning them off in the app (Squad → What I share) deletes the token.</p>
+<p>You can also switch notifications off in your phone’s settings.</p>
 
 <h3>4.11 Other content</h3>
 <p>Fonts and icons are built into the app and not loaded from other websites. Exercise help links open YouTube searches in your browser only if you tap them; no videos are embedded.</p>
@@ -153,10 +167,24 @@
 </ul>
 <p>Meta processes this data to measure our ads and may use it under its own terms, including to improve its ad delivery. Data may be transferred outside the UK/EEA under Standard Contractual Clauses. Meta’s privacy policy: <a href="https://www.facebook.com/privacy/policy/">facebook.com/privacy/policy</a>. You can also manage ad activity from other apps in your Facebook or Instagram settings (Off-Facebook activity / Your activity off Meta technologies).</p>
 
+<h3>4.14 Squads: what other people can see</h3>
+<p>Squad data is stored in Google Firebase (see 4.2). These are the people who can see it:</p>
+<ul>
+  <li><strong>Members of your Squad see:</strong> your username and your companion with its level; the days you trained; your number of workouts; your last workout (exercises, sets and reps, with no weights); how many personal records you set and on which exercises; your cardio minutes; whether you have Pro; and the Squad’s total of kilos lifted, with who lifted the most. When you do a partner workout, your partner sees the exercises and the sets you complete.</li>
+  <li><strong>Only while a Mission counts it:</strong> the number that Mission adds up, such as meals logged, days on target or weigh-ins (that you weighed in, never the result). In a week with a meal Mission, members can also see which of breakfast, lunch, dinner or snack you logged that day, never what it was. In a small Squad, a member may be able to work out your share from the total.</li>
+  <li><strong>You choose:</strong> whether your steps and your training balance are shown, under Squad → What I share.</li>
+  <li><strong>Never shown to other members:</strong> your body weight, body fat, calories, what you ate, the weight on each lift, your notes, your email address, your real name, and names you type for workouts or exercises.</li>
+  <li><strong>Other signed-in users</strong> can look up an exact username and find your companion, your Squad and whether you can be invited. If the leader opens the Squad to requests, they can also find the Squad’s name, crest, size and results.</li>
+  <li><strong>We can see</strong> Squad data when we review a report or fix a problem.</li>
+</ul>
+<p>There is no chat. Usernames and Squad names are visible to others, so please don’t use personal details in them. You can block or report people and Squads in the app.</p>
+
 <h2 id="keep">5. How long we keep it</h2>
 <ul>
   <li><strong>Local data:</strong> until you delete it, reset the app, or uninstall. Progress photos are erased on sign-out, Delete Account and Reset All Data.</li>
   <li><strong>Cloud data:</strong> until you delete your account.</li>
+  <li><strong>Squad data:</strong> your weekly numbers, offered plan and username are removed from the Squad when you leave it. Your username and Squad profile stay until you delete your account. What the Squad earned together (its mansion, plates and completed Missions) stays with the Squad. Old votes and kudos may keep an account ID, without your name.</li>
+  <li><strong>Reports</strong> are kept for as long as we need them to keep Squads safe.</li>
   <li><strong>Records from the old Refer a friend feature</strong> (removed in November 2026: codes, account IDs and dates, no health data) are not removed by Delete Account; we delete them on request.</li>
   <li><strong>Deleted accounts:</strong> removed from our active database immediately; residual copies may stay in Google’s encrypted backups for a short period before being overwritten.</li>
   <li><strong>Purchase records</strong> held by Google, Apple and RevenueCat are kept as long as tax and accounting law requires, and contain no fitness or health data.</li>
@@ -169,9 +197,9 @@
 <ul>
   <li><strong>Access</strong> your data. In the app you can see all of it, and share your progress with the Share buttons on each page. For a <strong>complete copy</strong> of everything we hold about you, email us and we will send it.</li>
   <li><strong>Rectify</strong> it. Edit most of it directly in the app.</li>
-  <li><strong>Erase</strong> it. Settings → Your data → Delete Account removes your account, your cloud copy and your data on the phone. To also remove any records from the old Refer a friend feature, email us.</li>
+  <li><strong>Erase</strong> it. Settings → Your data → Delete Account removes your account, your cloud copy, your username and Squad data, and your data on the phone. If you lead a Squad, it carries on with a new leader: a deputy, or else the next member in line. To also remove any records from the old Refer a friend feature, email us.</li>
   <li><strong>Portability.</strong> The copy we send you is in a structured, commonly used format.</li>
-  <li><strong>Withdraw consent.</strong> Disconnect Health Connect or Apple Health, change your ad choices, or delete your account.</li>
+  <li><strong>Withdraw consent.</strong> Leave your Squad, disconnect Health Connect or Apple Health, change your ad choices, or delete your account.</li>
   <li><strong>Object</strong> to or <strong>restrict</strong> processing. Contact us.</li>
 </ul>
 <p>To use any right, use the in-app controls or email <a href="mailto:Richardstrim89@gmail.com">Richardstrim89@gmail.com</a>. We reply within one month. You may complain to your supervisory authority: the <strong>CNIL</strong> in France, the <strong>ICO</strong> in the UK, or your national authority elsewhere in the EU. To delete your account without the app, see <a href="delete-account.html">how to delete your account or data</a>.</p>
@@ -183,7 +211,7 @@
 <p>RTC Fitness is <strong>not intended for anyone under 15</strong>. We do not knowingly collect data from children under 15. If you believe a child has provided us data, contact us and we will delete it.</p>
 
 <h2 id="security">9. Security</h2>
-<p>Data in transit is encrypted with TLS. Cloud data is protected by Firebase security rules that limit each person’s data to their own account. No system is perfectly secure, and we cannot guarantee absolute security.</p>
+<p>Data in transit is encrypted with TLS. Cloud data is protected by Firebase security rules that limit each person’s data to their own account, and Squad data to the people described in 4.14. No system is perfectly secure, and we cannot guarantee absolute security.</p>
 
 <h2 id="changes">10. Changes</h2>
 <p>We will update this policy as the app changes and revise the date at the top. We will tell you in the app about material changes.</p>
